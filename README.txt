@@ -1,15 +1,15 @@
-PESO PARTY — MOBILE OPTIMIZED
+PESO PARTY — TRY AGAIN EDITION
 
-Open index.html in a browser. To update your website, upload this index.html to your GitHub repository, replacing the old file.
+Open index.html in a browser or replace index.html in your GitHub repository.
+Tap the wheel or the button to start/stop. Stops automatically after 30 seconds.
 
-Winning chances per independent draw:
-PHP 5: 49.23529412%
-PHP 10: 43.76470588%
+Chances per independent draw:
+Try Again (no cash prize): 40%
+PHP 5: 35%
+PHP 10: 18%
 PHP 20: 5%
 PHP 50: 2%
-PHP 100: 0%
-PHP 500: 0%
+PHP 100 / PHP 500: 0% (decorative only)
+Total: 100%. Chance of a cash prize: 60%.
 
-The stop button requests a weighted random result; timing does not determine the prize. Includes optimized images, the larger tree image, and face in the prize pop-up.
-
-Mobile text and prize labels are smaller. Tap anywhere on the wheel or use the button to start/stop. The wheel also supports Enter and Space when focused. Taps are ignored during the reveal and while the result dialog is open.
+Each stop requests a weighted random result. Timing does not determine the outcome. Try Again is a no-prize result and does not automatically start a new round. Includes centered mobile layout, optimized images, tap controls, and face in result modal.
